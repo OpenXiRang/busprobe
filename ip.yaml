@@ -2,6 +2,7 @@ name: busprobe
 version: 0.1.0
 spec: '2.0'
 kind: ip
+layer: L3b
 lang: bsv
 identity:
   slug: busprobe-openxirang-bsv

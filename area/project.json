@@ -5,8 +5,8 @@
   "design_name": "busprobe",
   "description": "",
   "root_path": "/tmp/syn",
-  "created_at": "2026-12-13T10:01:43.384506+00:00",
-  "updated_at": "2026-12-13T10:01:43.384506+00:00",
+  "created_at": "2026-12-13T16:33:24.610701+00:00",
+  "updated_at": "2026-12-13T16:33:24.610701+00:00",
   "base_design": {
     "pdk": "ics55",
     "pdk_root": "/home/runner/.local/share/ecc/pdks/icsprout55/v1.10.102",
@@ -44,8 +44,8 @@
       "start_step": "Synth",
       "end_step": "Synth",
       "status": "success",
-      "created_at": "2026-12-13T10:01:43.384506+00:00",
-      "updated_at": "2026-12-13T10:01:58.763268+00:00",
+      "created_at": "2026-12-13T16:33:24.610701+00:00",
+      "updated_at": "2026-12-13T16:33:43.003687+00:00",
       "parameter_patch": {},
       "metrics_summary": {},
       "step_metrics": {}
